@@ -7,7 +7,7 @@ Use this plugin as you would all other Chai plugins:
 ```javascript
 var chai = require('chai');
 
-chai.use(require('chai-connect-middleware'));
+chai.use(require('@passport-next/chai-connect-middleware'));
 ```
 
 #### Implement Test Cases
