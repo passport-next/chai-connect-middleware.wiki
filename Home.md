@@ -5,9 +5,10 @@
 Use this plugin as you would all other Chai plugins:
 
 ```javascript
-var chai = require('chai');
+import { expect, use } from 'chai';
+import connectMiddleware from '@passport-next/chai-connect-middleware';
 
-chai.use(require('@passport-next/chai-connect-middleware'));
+const chai = use(connectMiddleware);
 ```
 
 #### Implement Test Cases
